@@ -6,4 +6,3 @@ i completed git
 still im reading
 im in revert
 IM in reset
-this is new line
